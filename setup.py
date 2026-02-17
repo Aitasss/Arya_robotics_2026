@@ -24,6 +24,7 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            'first_node = Arya_robotics_2026.scripts.first_node:main',
         ],
     },
 )
